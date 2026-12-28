@@ -17,7 +17,13 @@ simple to do.  Currently the following builder objects are supported:
 }
 
   pkg_files = Dir[
-    '[A-Z]*',
+    'CHANGES',
+    'Gemfile',
+    'MIT-LICENSE',
+    'README.md',
+    'Rakefile',
+    'builder.blurb',
+    'builder.gemspec',
     'doc/**/*',
     'lib/**/*.rb',
     'test/**/*.rb',
